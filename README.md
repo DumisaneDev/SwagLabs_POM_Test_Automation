@@ -48,17 +48,16 @@ The project requires the following dependencies:
 -------------------
 
 1. Clone the repository:
-   ```bash
-git clone https://your-repo-url.git
-```
+   ```
+   git clone https://your-repo-url.git
+
 2. Navigate to the project directory:
-   ```bash
+```
 cd swaglabs-login-test
 ```
 3. Build the project:
-   ```bash
-mvn clean compile
-```
+   ```
+   mvn clean compile
 
 ## Test Features
 --------------
