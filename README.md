@@ -14,9 +14,6 @@ A Selenium WebDriver-based test automation suite for validating login functional
 * [Running the Tests](#running-the-tests)
 * [Expected Results](#expected-results)
 * [Known Limitations](#known-limitations)
-* [Future Enhancements](#future-enhancements)
-* [Contributing](#contributing)
-* [License](#license)
 
 ## Overview
 --------
